@@ -8,7 +8,7 @@ A solução permite o controle remoto da lâmpada, o monitoramento da luminosida
 
 ARQUITETURA
 
-![alt text](<Arquiterura_do_Projeto/Smart Lamp.drawio.png>)
+![alt text](<Arquiterura_do_Projeto/SmartLamp.png>)
 
 MODELO DE ENTIDADE (FIWARE)
 
@@ -34,10 +34,10 @@ A entidade Smart Lamp é modelada como um objeto de dados com atributos e metada
     *   Protocolo de comunicação
 
 FUNCIONALIDADES
-    *   Controle remoto via MQTT para ligar e desligar a lâmpada
-    *   Leitura de luminosidade utilizando sensor LDR
-    *   Publicação dos dados de luminosidade em tópicos MQTT
-    *   Atualização do estado da lâmpada em tempo real
+*   Controle remoto via MQTT para ligar e desligar a lâmpada
+*   Leitura de luminosidade utilizando sensor LDR
+*   Publicação dos dados de luminosidade em tópicos MQTT
+*   Atualização do estado da lâmpada em tempo real
 
 SIMULAÇÃO
 
@@ -47,11 +47,11 @@ https://wokwi.com/projects/459754104858522625
 
 EXECUÇÃO
 
-1)Acessar o link da simulação no Wokwi
-2)Iniciar a execução do projeto
-3)Observar os valores de luminosidade capturados pelo sensor LDR
-4)Enviar comandos MQTT para controle da lâmpada
-5)Verificar o retorno do estado em tempo real
+## 1- Acessar o link da simulação no Wokwi
+## 2-Iniciar a execução do projeto
+## 3-Observar os valores de luminosidade capturados pelo sensor LDR
+## 4-Enviar comandos MQTT para controle da lâmpada
+## 5-Verificar o retorno do estado em tempo real
 
 EQUIPE
 
