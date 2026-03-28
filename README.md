@@ -1,16 +1,16 @@
-Smart Lamp - IoT com ESP32, MQTT e FIWARE
+## Smart Lamp - IoT com ESP32, MQTT e FIWARE
 
-DESCRIÇÃO
+## DESCRIÇÃO
 
 O projeto Smart Lamp consiste no desenvolvimento de uma lâmpada inteligente integrada a um ecossistema de Internet das Coisas (IoT), utilizando o microcontrolador ESP32 e comunicação via protocolo MQTT.
 
 A solução permite o controle remoto da lâmpada, o monitoramento da luminosidade ambiente e o envio de dados em tempo real. O projeto segue o conceito de entidades da plataforma FIWARE, promovendo interoperabilidade e integração com sistemas inteligentes.
 
-ARQUITETURA
+## ARQUITETURA
 
 ![alt text](<Arquiterura_do_Projeto/SmartLamp.png>)
 
-MODELO DE ENTIDADE (FIWARE)
+## MODELO DE ENTIDADE (FIWARE)
 
 A entidade Smart Lamp é modelada como um objeto de dados com atributos e metadados que descrevem seu comportamento dentro de um ambiente IoT.
 
@@ -33,27 +33,27 @@ A entidade Smart Lamp é modelada como um objeto de dados com atributos e metada
     *   Tipo da entidade
     *   Protocolo de comunicação
 
-FUNCIONALIDADES
+## FUNCIONALIDADES
 *   Controle remoto via MQTT para ligar e desligar a lâmpada
 *   Leitura de luminosidade utilizando sensor LDR
 *   Publicação dos dados de luminosidade em tópicos MQTT
 *   Atualização do estado da lâmpada em tempo real
 
-SIMULAÇÃO
+## SIMULAÇÃO
 
 O projeto pode ser testado online por meio da plataforma Wokwi:
 
 https://wokwi.com/projects/459754104858522625
 
-EXECUÇÃO
+## EXECUÇÃO
 
-## 1- Acessar o link da simulação no Wokwi
-## 2-Iniciar a execução do projeto
-## 3-Observar os valores de luminosidade capturados pelo sensor LDR
-## 4-Enviar comandos MQTT para controle da lâmpada
-## 5-Verificar o retorno do estado em tempo real
+ * 1- Acessar o link da simulação no Wokwi
+ * 2-Iniciar a execução do projeto
+ * 3-Observar os valores de luminosidade capturados pelo sensor LDR
+ * 4-Enviar comandos MQTT para controle da lâmpada
+ * 5-Verificar o retorno do estado em tempo real
 
-EQUIPE
+## EQUIPE
 
 | Nome                           | RM     | Função |
 | ------------------------------ | ------ | ------ |
